@@ -1,14 +1,15 @@
 class MicrowaveExecutor{
-	public static void main(String[] samsung){
-		boolean isOn = Microwave.onOrOff();
-		System.out.println("Is the microwave on? : "+isOn);
-		Microwave.increaseTemp();
-		Microwave.increaseTemp();
-		Microwave.increaseTemp();
-		Microwave.decreaseTemp();
-		Microwave.decreaseTemp();
-		isOn = Microwave.onOrOff();
-		System.out.println("Is the microwave on? : "+isOn);
-		Microwave.decreaseTemp();
+	public static void main(String[] air){
+		int price = Microwave.getPrice();
+		String brand = Microwave.getBrand();
+		String model = Microwave.getModel();
+		String itemType = Microwave.getItemType();
+		String asin = Microwave.getASIN();
+		
+		System.out.println("The type of item is :" + itemType);
+		System.out.println("The brand of the Microwave is " + brand);
+		System.out.println("The price of the Microwave is " + price);
+		System.out.println("The model of the Microwave is " + model);
+		System.out.println("The asin is " + asin);
 	}
 }
